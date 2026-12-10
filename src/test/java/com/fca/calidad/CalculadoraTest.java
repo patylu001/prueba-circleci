@@ -19,7 +19,7 @@ class CalculadoraTest {
     void sumaNumerosPositivos() {
         double resultado = calculadora.suma(5.0, 3.0);
         assertEquals(8.0, resultado, 0.0001);
-        assertEquals(8.0, calculadora.resultado, 0.0001);
+        assertEquals(81.0, calculadora.resultado, 0.0001);
     }
 
     @Test
